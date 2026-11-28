@@ -274,7 +274,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   /* =========================================================
-     4. SCROLL CHOREOGRAPHY
+     4. SCROLL CHOREOGRAPHY & MOBILE SCROLL REVEAL
      ========================================================= */
   const helloWord = document.getElementById("helloWord");
   const projectStage = document.getElementById("project-stage");
@@ -447,6 +447,20 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   updateScrollAnimations();
+
+  /* Observer untuk Mobile Scroll Reveal (<= 900px) */
+  if (window.innerWidth <= 900) {
+    const mobileCards = document.querySelectorAll(".stage-card, .project-stage__zoom-info");
+    const cardObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+        }
+      });
+    }, { threshold: 0.15 });
+
+    mobileCards.forEach((card) => cardObserver.observe(card));
+  }
 
   /* =========================================================
      5. ORANGE CURSOR AURA / GLOW
