@@ -792,7 +792,7 @@ img {
   margin-bottom: 14px;
 }
 
-/* PROJECT STAGE */
+/* PROJECT STAGE (DESKTOP STICKY & SCROLL ANIMATION) */
 .project-stage {
   position: relative;
   height: 260vh;
@@ -1456,7 +1456,7 @@ img {
 }
 
 /* =========================================================
-   RESPONSIVE DESIGN (TABLET & MOBILE ADAPTATION)
+   MOBILE-ONLY ADJUSTMENTS (<= 900px) — DESKTOP UTUH
    ========================================================= */
 @media (max-width: 900px) {
   .navbar__links {
@@ -1511,7 +1511,7 @@ img {
     height: 240px;
   }
 
-  /* Layout & Animasi Scroll Project di HP */
+  /* Layout & Animasi Scroll Project khusus HP */
   .project-stage {
     height: auto;
     padding: 80px 0;

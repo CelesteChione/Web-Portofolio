@@ -274,7 +274,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   /* =========================================================
-     4. SCROLL CHOREOGRAPHY & MOBILE SCROLL REVEAL
+     4. SCROLL CHOREOGRAPHY (GABUNG -> PECAH -> KE BAWAH)
      ========================================================= */
   const helloWord = document.getElementById("helloWord");
   const projectStage = document.getElementById("project-stage");
@@ -448,7 +448,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   updateScrollAnimations();
 
-  /* Observer untuk Mobile Scroll Reveal (<= 900px) */
+  /* Observer khusus Mobile Scroll Reveal (<= 900px) */
   if (window.innerWidth <= 900) {
     const mobileCards = document.querySelectorAll(".stage-card, .project-stage__zoom-info");
     const cardObserver = new IntersectionObserver((entries) => {
